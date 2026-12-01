@@ -42,5 +42,16 @@
     "previewWidth": 816,
     "previewHeight": 1056,
     "pages": 1
+  },
+  {
+    "id": "move-out-checklist",
+    "title": "Move-out cleaning checklist",
+    "description": "Room by room: kitchen, bathroom, bedrooms and living areas, walls and floors, a final walkthrough, and the one-hour minimum version.",
+    "pdf": "/assets/printables/move-out-cleaning-checklist.pdf",
+    "preview": "/assets/printables/preview-move-out-checklist.png",
+    "previewAlt": "Preview of the move-out cleaning checklist: room-by-room tasks with checkboxes and time budgets for the kitchen, bathroom, bedrooms and living areas, walls, doors and fixtures.",
+    "previewWidth": 816,
+    "previewHeight": 1056,
+    "pages": 2
   }
 ]
